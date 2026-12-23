@@ -1,8 +1,13 @@
 import Container from 'react-bootstrap/Container';
 import Navbar from 'react-bootstrap/Navbar';
 import { Link } from 'react-router-dom';
+import { searchRestuarant } from '../redux/restaurantSlice';
+import { useDispatch } from 'react-redux';
 
 function Header() {
+
+    const dispatch = useDispatch();
+
     return (
         <>
             <Navbar className="bg-body-tertiary bg-dark">
@@ -23,7 +28,10 @@ function Header() {
                                 <span style={{ color: "white" }} > Food Circle </span>
                             </Navbar.Brand>
 
-                            <input type="text" placeholder='Search by Neighborhood...' className='form-control w-25' />
+                            <input 
+                            onChange={(e)=> dispatch(searchRestuarant(e.target.value))}
+                            
+                            type="text" placeholder='Search by Neighborhood...' className='form-control w-25' />
 
                         </div>
 

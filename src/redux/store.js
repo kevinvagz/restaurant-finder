@@ -3,7 +3,8 @@ import restaurantData from "./restaurantSlice";
 
 const store = configureStore({
     reducer: {
-         restaurantStore:restaurantData
+          // name
+         restaurantStore : restaurantData
     }
 })
 export default store;

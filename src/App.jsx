@@ -6,7 +6,6 @@ import RestView from "./pages/RestView"
 
 
 
-
 function App() {
 
 
@@ -18,7 +17,7 @@ function App() {
 
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/restaurant_view" element={<RestView />} />
+        <Route path="/restaurant_view/:id" element={<RestView />} />
       </Routes>
 
       <Footer />

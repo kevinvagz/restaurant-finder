@@ -8,11 +8,13 @@ function RestCard({ restData }) {
 
 
     return (
-        <>
-            <Link to="/restaurant_view" style={{ textDecoration: 'none' }} >
+         <>            
+                                       {/*  card id is also passed with link if clicked  */}
+            <Link to={`/restaurant_view/${restData.id}`}                                              style={{ textDecoration: 'none' }} >
+               
                 <Card style={{ width: '18rem' }}>
                     <Card.Img variant="top"
-                        height={'250px'}
+                        height={'350px'}
                         className='p-3'
                         src={restData.photograph} />
                     <Card.Body>
