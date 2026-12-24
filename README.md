@@ -1,16 +1,20 @@
-# React + Vite
+# Restaurant Finder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive restaurant discovery web application built with React and Redux Toolkit, featuring neighborhood search filtering, dynamic detail views, operating hours, and customer reviews.
 
-Currently, two official plugins are available:
+## Tech Stack
+- **Frontend:** React, Vite, React Router DOM
+- **State Management:** Redux Toolkit (`createSlice`, `createAsyncThunk`)
+- **Styling:** React-Bootstrap, Bootswatch Theme
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
+- **Restaurant Grid (`Home`, `RestCard`):** Fetches and displays restaurant listings from local JSON data via Redux async thunks.
+- **Reversible Neighborhood Filter (`restaurantSlice`):** Filters restaurants by neighborhood in real time without mutating the source list.
+- **Dynamic Detail Page (`RestView`):** Reload-safe routing with an interactive operating hours modal and collapsible customer reviews.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+```bash
+git clone [https://github.com/kevinvagz/restaurant-finder.git](https://github.com/kevinvagz/restaurant-finder.git)
+cd restaurant-finder
+npm install
+npm run dev
